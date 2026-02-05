@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|c:\\users\\user\\source\\repos\\tictactoeserver\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\broadcastserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:broadcastserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|c:\\users\\user\\source\\repos\\tictactoeserver\\gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|C:\\Users\\user\\source\\repos\\TicTacToeServer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C7A7705-267C-4DEB-AFD2-B1F457A08A7C}|TicTacToeServer.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameMode.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameMode.cs",
+              "RelativeDocumentMoniker": "GameMode.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameMode.cs",
+              "RelativeToolTip": "GameMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:58:08.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BroadcastServer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\BroadcastServer.cs",
+              "RelativeDocumentMoniker": "BroadcastServer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\BroadcastServer.cs",
+              "RelativeToolTip": "BroadcastServer.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T14:16:47.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:26:45.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAADwv9YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:16:08.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameRoom.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameRoom.cs",
+              "RelativeDocumentMoniker": "GameRoom.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameRoom.cs",
+              "RelativeToolTip": "GameRoom.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAADwvwMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:14:45.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "ClientHandler.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\ClientHandler.cs",
+              "RelativeToolTip": "ClientHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:14:02.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameServer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameServer.cs",
+              "RelativeDocumentMoniker": "GameServer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\GameServer.cs",
+              "RelativeToolTip": "GameServer.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAUwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:13:04.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeServer\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-11T06:12:29.399Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 76,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
