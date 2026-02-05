@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\TicTacToeServer\bin\Debug\TicTacToeServer.exe.config
+C:\Users\user\source\repos\TicTacToeServer\bin\Debug\TicTacToeServer.exe
+C:\Users\user\source\repos\TicTacToeServer\bin\Debug\TicTacToeServer.pdb
+C:\Users\user\source\repos\TicTacToeServer\obj\Debug\TicTacToeServer.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\TicTacToeServer\obj\Debug\TicTacToeServer.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\TicTacToeServer\obj\Debug\TicTacToeServer.exe
+C:\Users\user\source\repos\TicTacToeServer\obj\Debug\TicTacToeServer.pdb
+C:\Users\user\source\repos\TicTacToeServer\obj\Debug\TicTacToeServer.exe.config

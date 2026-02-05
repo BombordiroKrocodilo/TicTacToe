@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|c:\\users\\user\\source\\repos\\tictactoewpf\\serversetupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:serversetupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|c:\\users\\user\\source\\repos\\tictactoewpf\\serversetupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:serversetupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\findserverswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:findserverswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|c:\\users\\user\\source\\repos\\tictactoewpf\\findserverswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:findserverswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|c:\\users\\user\\source\\repos\\tictactoewpf\\findserverswindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:findserverswindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|c:\\users\\user\\source\\repos\\tictactoewpf\\serverinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:serverinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\serversetupwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:serversetupwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\gamewindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:gamewindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\porthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:porthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|C:\\Users\\user\\source\\repos\\TicTacToeWPF\\networkdiscovery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80587A41-F8DE-4822-9170-EE6C1CE9977B}|TicTacToeWPF.csproj|solutionrelative:networkdiscovery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FindServersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml",
+              "RelativeDocumentMoniker": "FindServersWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml",
+              "RelativeToolTip": "FindServersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T11:56:18.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FindServersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml",
+              "RelativeDocumentMoniker": "FindServersWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml",
+              "RelativeToolTip": "FindServersWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T11:22:14.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServerSetupWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml",
+              "RelativeDocumentMoniker": "ServerSetupWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml",
+              "RelativeToolTip": "ServerSetupWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T11:22:03.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerInfo.cs",
+              "RelativeDocumentMoniker": "ServerInfo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerInfo.cs",
+              "RelativeToolTip": "ServerInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T11:16:59.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerSetupWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ServerSetupWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml.cs",
+              "RelativeToolTip": "ServerSetupWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:48:26.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServerSetupWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml",
+              "RelativeDocumentMoniker": "ServerSetupWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\ServerSetupWindow.xaml",
+              "RelativeToolTip": "ServerSetupWindow.xaml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAewCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-31T13:23:02.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameWindow.xaml",
+              "RelativeDocumentMoniker": "GameWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameWindow.xaml",
+              "RelativeToolTip": "GameWindow.xaml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-31T13:22:01.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FindServersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FindServersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\FindServersWindow.xaml.cs",
+              "RelativeToolTip": "FindServersWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T13:45:23.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GameWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameWindow.xaml.cs",
+              "RelativeToolTip": "GameWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:50:47.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-11T06:31:29.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:31:28.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameMode.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameMode.cs",
+              "RelativeDocumentMoniker": "GameMode.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\GameMode.cs",
+              "RelativeToolTip": "GameMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T13:37:26.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PortHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\PortHelper.cs",
+              "RelativeDocumentMoniker": "PortHelper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\PortHelper.cs",
+              "RelativeToolTip": "PortHelper.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAywFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T14:35:50.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NetworkDiscovery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\NetworkDiscovery.cs",
+              "RelativeDocumentMoniker": "NetworkDiscovery.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToeWPF\\NetworkDiscovery.cs",
+              "RelativeToolTip": "NetworkDiscovery.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T14:09:40.826Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 76,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
